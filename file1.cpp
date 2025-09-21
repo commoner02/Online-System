@@ -9,14 +9,14 @@ class Payment(){
 
 };
 
-class creditCard : public Payment {
+class Paypal: public Payment {
 
     public:
     void makePayment(double amount){
-        cout<<"payment with credit card";
+        cout<<"payment with paypal";
     }
-    int getTransactionId(){
-        return 12345;
+    int getTransactiondate(){
+        return 2025;
     }
 
 };
