@@ -13,10 +13,10 @@ class creditCard : public Payment {
 
     public:
     void makePayment(double amount){
-        cout<<"payment with credit card";
+        cout<<"payment with credit card on main";
     }
     int getTransactionId(){
-        return 12345;
+        return 12345678;
     }
 
 };
